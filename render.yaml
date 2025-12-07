@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: railway-streamlit
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run railway_streamlit_full.py --server.port $PORT --server.address 0.0.0.0
